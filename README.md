@@ -2,7 +2,7 @@
 
 A desktop and browser implementation of **Shisima**, the traditional Kenyan three-in-a-row strategy game, featuring pre-rendered 3D carved wood, sandstone, basalt, ivory, and antique bronze assets created in Blender.
 
-**[Play in Browser (GitHub Pages)](https://gr33nops.github.io/shisima/)**
+**[Play in Browser (GitHub Pages)](https://z41n0.github.io/shisima/)**
 
 <p align="center">
   <img src="media/gameplay.gif" alt="Shisima gameplay" width="680">
